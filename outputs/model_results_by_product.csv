@@ -1,0 +1,13 @@
+product,model,MAE,RMSE,MAPE_pct
+Notebook,naive,176.92,208.82,16.06
+Notebook,seasonal_naive,119.88,168.05,11.55
+Notebook,holt_winters,83.93,112.85,7.86
+Notebook,random_forest,71.47,93.67,6.85
+Water Bottle,naive,182.27,216.41,28.4
+Water Bottle,seasonal_naive,123.81,169.48,15.03
+Water Bottle,holt_winters,96.65,128.34,11.63
+Water Bottle,random_forest,61.36,81.86,7.88
+Winter Jacket,naive,268.31,308.57,58.13
+Winter Jacket,seasonal_naive,46.92,63.22,12.66
+Winter Jacket,holt_winters,32.43,46.43,9.67
+Winter Jacket,random_forest,46.75,64.82,13.47

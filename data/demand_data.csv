@@ -1,0 +1,625 @@
+date,product,demand,promo
+2021-01-04,Water Bottle,324,0
+2021-01-11,Water Bottle,358,0
+2021-01-18,Water Bottle,449,1
+2021-01-25,Water Bottle,381,0
+2021-02-01,Water Bottle,434,1
+2021-02-08,Water Bottle,356,0
+2021-02-15,Water Bottle,310,0
+2021-02-22,Water Bottle,418,0
+2021-03-01,Water Bottle,393,0
+2021-03-08,Water Bottle,399,0
+2021-03-15,Water Bottle,417,0
+2021-03-22,Water Bottle,473,0
+2021-03-29,Water Bottle,476,0
+2021-04-05,Water Bottle,474,0
+2021-04-12,Water Bottle,611,1
+2021-04-19,Water Bottle,706,1
+2021-04-26,Water Bottle,509,0
+2021-05-03,Water Bottle,561,0
+2021-05-10,Water Bottle,720,1
+2021-05-17,Water Bottle,618,0
+2021-05-24,Water Bottle,738,0
+2021-05-31,Water Bottle,684,0
+2021-06-07,Water Bottle,654,0
+2021-06-14,Water Bottle,695,0
+2021-06-21,Water Bottle,771,1
+2021-06-28,Water Bottle,596,0
+2021-07-05,Water Bottle,611,0
+2021-07-12,Water Bottle,635,0
+2021-07-19,Water Bottle,704,0
+2021-07-26,Water Bottle,716,0
+2021-08-02,Water Bottle,660,0
+2021-08-09,Water Bottle,792,1
+2021-08-16,Water Bottle,585,0
+2021-08-23,Water Bottle,866,1
+2021-08-30,Water Bottle,682,0
+2021-09-06,Water Bottle,578,0
+2021-09-13,Water Bottle,557,0
+2021-09-20,Water Bottle,581,0
+2021-09-27,Water Bottle,626,0
+2021-10-04,Water Bottle,562,0
+2021-10-11,Water Bottle,516,0
+2021-10-18,Water Bottle,637,1
+2021-10-25,Water Bottle,556,1
+2021-11-01,Water Bottle,511,0
+2021-11-08,Water Bottle,442,0
+2021-11-15,Water Bottle,397,0
+2021-11-22,Water Bottle,422,0
+2021-11-29,Water Bottle,403,0
+2021-12-06,Water Bottle,418,0
+2021-12-13,Water Bottle,427,0
+2021-12-20,Water Bottle,425,0
+2021-12-27,Water Bottle,387,0
+2022-01-03,Water Bottle,372,0
+2022-01-10,Water Bottle,369,0
+2022-01-17,Water Bottle,310,0
+2022-01-24,Water Bottle,394,0
+2022-01-31,Water Bottle,504,1
+2022-02-07,Water Bottle,395,0
+2022-02-14,Water Bottle,383,0
+2022-02-21,Water Bottle,465,0
+2022-02-28,Water Bottle,437,0
+2022-03-07,Water Bottle,401,0
+2022-03-14,Water Bottle,475,0
+2022-03-21,Water Bottle,476,0
+2022-03-28,Water Bottle,659,1
+2022-04-04,Water Bottle,521,0
+2022-04-11,Water Bottle,564,0
+2022-04-18,Water Bottle,572,0
+2022-04-25,Water Bottle,560,0
+2022-05-02,Water Bottle,646,0
+2022-05-09,Water Bottle,694,0
+2022-05-16,Water Bottle,713,0
+2022-05-23,Water Bottle,805,1
+2022-05-30,Water Bottle,726,0
+2022-06-06,Water Bottle,973,1
+2022-06-13,Water Bottle,938,1
+2022-06-20,Water Bottle,749,0
+2022-06-27,Water Bottle,662,0
+2022-07-04,Water Bottle,760,0
+2022-07-11,Water Bottle,722,0
+2022-07-18,Water Bottle,712,0
+2022-07-25,Water Bottle,756,0
+2022-08-01,Water Bottle,792,0
+2022-08-08,Water Bottle,843,0
+2022-08-15,Water Bottle,794,1
+2022-08-22,Water Bottle,752,0
+2022-08-29,Water Bottle,710,0
+2022-09-05,Water Bottle,903,1
+2022-09-12,Water Bottle,659,0
+2022-09-19,Water Bottle,836,1
+2022-09-26,Water Bottle,775,1
+2022-10-03,Water Bottle,542,0
+2022-10-10,Water Bottle,602,0
+2022-10-17,Water Bottle,516,0
+2022-10-24,Water Bottle,562,0
+2022-10-31,Water Bottle,560,0
+2022-11-07,Water Bottle,466,0
+2022-11-14,Water Bottle,484,0
+2022-11-21,Water Bottle,492,0
+2022-11-28,Water Bottle,441,0
+2022-12-05,Water Bottle,520,0
+2022-12-12,Water Bottle,429,0
+2022-12-19,Water Bottle,390,0
+2022-12-26,Water Bottle,551,1
+2023-01-02,Water Bottle,406,0
+2023-01-09,Water Bottle,430,0
+2023-01-16,Water Bottle,398,0
+2023-01-23,Water Bottle,438,0
+2023-01-30,Water Bottle,395,0
+2023-02-06,Water Bottle,416,0
+2023-02-13,Water Bottle,463,0
+2023-02-20,Water Bottle,642,1
+2023-02-27,Water Bottle,508,0
+2023-03-06,Water Bottle,492,0
+2023-03-13,Water Bottle,475,0
+2023-03-20,Water Bottle,581,0
+2023-03-27,Water Bottle,563,0
+2023-04-03,Water Bottle,583,0
+2023-04-10,Water Bottle,655,0
+2023-04-17,Water Bottle,618,0
+2023-04-24,Water Bottle,650,0
+2023-05-01,Water Bottle,670,0
+2023-05-08,Water Bottle,690,0
+2023-05-15,Water Bottle,825,1
+2023-05-22,Water Bottle,630,0
+2023-05-29,Water Bottle,755,0
+2023-06-05,Water Bottle,880,1
+2023-06-12,Water Bottle,746,0
+2023-06-19,Water Bottle,804,0
+2023-06-26,Water Bottle,890,1
+2023-07-03,Water Bottle,1148,1
+2023-07-10,Water Bottle,891,0
+2023-07-17,Water Bottle,790,0
+2023-07-24,Water Bottle,810,0
+2023-07-31,Water Bottle,756,0
+2023-08-07,Water Bottle,853,1
+2023-08-14,Water Bottle,902,1
+2023-08-21,Water Bottle,837,0
+2023-08-28,Water Bottle,752,0
+2023-09-04,Water Bottle,638,0
+2023-09-11,Water Bottle,719,0
+2023-09-18,Water Bottle,760,0
+2023-09-25,Water Bottle,627,0
+2023-10-02,Water Bottle,583,0
+2023-10-09,Water Bottle,761,1
+2023-10-16,Water Bottle,844,1
+2023-10-23,Water Bottle,524,0
+2023-10-30,Water Bottle,551,0
+2023-11-06,Water Bottle,594,0
+2023-11-13,Water Bottle,706,1
+2023-11-20,Water Bottle,502,0
+2023-11-27,Water Bottle,565,0
+2023-12-04,Water Bottle,465,0
+2023-12-11,Water Bottle,462,0
+2023-12-18,Water Bottle,392,0
+2023-12-25,Water Bottle,486,0
+2024-01-01,Water Bottle,464,0
+2024-01-08,Water Bottle,444,0
+2024-01-15,Water Bottle,428,0
+2024-01-22,Water Bottle,455,0
+2024-01-29,Water Bottle,436,0
+2024-02-05,Water Bottle,454,0
+2024-02-12,Water Bottle,491,0
+2024-02-19,Water Bottle,514,0
+2024-02-26,Water Bottle,530,0
+2024-03-04,Water Bottle,503,0
+2024-03-11,Water Bottle,481,0
+2024-03-18,Water Bottle,523,0
+2024-03-25,Water Bottle,660,0
+2024-04-01,Water Bottle,600,0
+2024-04-08,Water Bottle,804,1
+2024-04-15,Water Bottle,711,0
+2024-04-22,Water Bottle,680,0
+2024-04-29,Water Bottle,947,1
+2024-05-06,Water Bottle,723,0
+2024-05-13,Water Bottle,726,0
+2024-05-20,Water Bottle,882,0
+2024-05-27,Water Bottle,855,0
+2024-06-03,Water Bottle,880,0
+2024-06-10,Water Bottle,756,0
+2024-06-17,Water Bottle,795,0
+2024-06-24,Water Bottle,843,0
+2024-07-01,Water Bottle,831,0
+2024-07-08,Water Bottle,1125,1
+2024-07-15,Water Bottle,889,0
+2024-07-22,Water Bottle,1162,1
+2024-07-29,Water Bottle,1022,1
+2024-08-05,Water Bottle,847,0
+2024-08-12,Water Bottle,890,0
+2024-08-19,Water Bottle,783,0
+2024-08-26,Water Bottle,757,0
+2024-09-02,Water Bottle,1063,1
+2024-09-09,Water Bottle,649,0
+2024-09-16,Water Bottle,817,0
+2024-09-23,Water Bottle,874,1
+2024-09-30,Water Bottle,691,0
+2024-10-07,Water Bottle,910,1
+2024-10-14,Water Bottle,680,0
+2024-10-21,Water Bottle,559,0
+2024-10-28,Water Bottle,564,0
+2024-11-04,Water Bottle,581,0
+2024-11-11,Water Bottle,597,0
+2024-11-18,Water Bottle,698,1
+2024-11-25,Water Bottle,526,0
+2024-12-02,Water Bottle,494,0
+2024-12-09,Water Bottle,562,0
+2024-12-16,Water Bottle,484,0
+2024-12-23,Water Bottle,514,0
+2021-01-04,Winter Jacket,463,0
+2021-01-11,Winter Jacket,416,0
+2021-01-18,Winter Jacket,389,0
+2021-01-25,Winter Jacket,447,0
+2021-02-01,Winter Jacket,443,0
+2021-02-08,Winter Jacket,446,0
+2021-02-15,Winter Jacket,384,0
+2021-02-22,Winter Jacket,359,0
+2021-03-01,Winter Jacket,353,0
+2021-03-08,Winter Jacket,300,0
+2021-03-15,Winter Jacket,309,0
+2021-03-22,Winter Jacket,287,0
+2021-03-29,Winter Jacket,258,0
+2021-04-05,Winter Jacket,238,0
+2021-04-12,Winter Jacket,242,0
+2021-04-19,Winter Jacket,205,0
+2021-04-26,Winter Jacket,179,0
+2021-05-03,Winter Jacket,149,0
+2021-05-10,Winter Jacket,140,0
+2021-05-17,Winter Jacket,149,0
+2021-05-24,Winter Jacket,126,0
+2021-05-31,Winter Jacket,125,0
+2021-06-07,Winter Jacket,125,0
+2021-06-14,Winter Jacket,136,0
+2021-06-21,Winter Jacket,133,0
+2021-06-28,Winter Jacket,130,0
+2021-07-05,Winter Jacket,149,0
+2021-07-12,Winter Jacket,153,0
+2021-07-19,Winter Jacket,137,0
+2021-07-26,Winter Jacket,187,0
+2021-08-02,Winter Jacket,188,0
+2021-08-09,Winter Jacket,173,0
+2021-08-16,Winter Jacket,238,0
+2021-08-23,Winter Jacket,249,0
+2021-08-30,Winter Jacket,265,0
+2021-09-06,Winter Jacket,304,0
+2021-09-13,Winter Jacket,310,0
+2021-09-20,Winter Jacket,342,0
+2021-09-27,Winter Jacket,352,0
+2021-10-04,Winter Jacket,375,0
+2021-10-11,Winter Jacket,368,0
+2021-10-18,Winter Jacket,432,0
+2021-10-25,Winter Jacket,499,0
+2021-11-01,Winter Jacket,443,0
+2021-11-08,Winter Jacket,440,0
+2021-11-15,Winter Jacket,576,1
+2021-11-22,Winter Jacket,440,0
+2021-11-29,Winter Jacket,490,0
+2021-12-06,Winter Jacket,497,0
+2021-12-13,Winter Jacket,504,0
+2021-12-20,Winter Jacket,532,0
+2021-12-27,Winter Jacket,476,0
+2022-01-03,Winter Jacket,473,0
+2022-01-10,Winter Jacket,441,0
+2022-01-17,Winter Jacket,451,0
+2022-01-24,Winter Jacket,388,0
+2022-01-31,Winter Jacket,585,1
+2022-02-07,Winter Jacket,395,0
+2022-02-14,Winter Jacket,378,0
+2022-02-21,Winter Jacket,387,0
+2022-02-28,Winter Jacket,342,0
+2022-03-07,Winter Jacket,319,0
+2022-03-14,Winter Jacket,368,1
+2022-03-21,Winter Jacket,282,0
+2022-03-28,Winter Jacket,346,1
+2022-04-04,Winter Jacket,267,0
+2022-04-11,Winter Jacket,216,0
+2022-04-18,Winter Jacket,211,0
+2022-04-25,Winter Jacket,187,0
+2022-05-02,Winter Jacket,196,0
+2022-05-09,Winter Jacket,178,0
+2022-05-16,Winter Jacket,137,0
+2022-05-23,Winter Jacket,141,0
+2022-05-30,Winter Jacket,135,0
+2022-06-06,Winter Jacket,157,1
+2022-06-13,Winter Jacket,123,0
+2022-06-20,Winter Jacket,123,0
+2022-06-27,Winter Jacket,129,0
+2022-07-04,Winter Jacket,146,1
+2022-07-11,Winter Jacket,159,0
+2022-07-18,Winter Jacket,210,1
+2022-07-25,Winter Jacket,177,0
+2022-08-01,Winter Jacket,185,0
+2022-08-08,Winter Jacket,206,0
+2022-08-15,Winter Jacket,268,0
+2022-08-22,Winter Jacket,285,0
+2022-08-29,Winter Jacket,268,0
+2022-09-05,Winter Jacket,281,0
+2022-09-12,Winter Jacket,315,0
+2022-09-19,Winter Jacket,342,0
+2022-09-26,Winter Jacket,344,0
+2022-10-03,Winter Jacket,404,0
+2022-10-10,Winter Jacket,414,0
+2022-10-17,Winter Jacket,426,0
+2022-10-24,Winter Jacket,548,1
+2022-10-31,Winter Jacket,501,0
+2022-11-07,Winter Jacket,466,0
+2022-11-14,Winter Jacket,589,0
+2022-11-21,Winter Jacket,520,0
+2022-11-28,Winter Jacket,524,0
+2022-12-05,Winter Jacket,680,1
+2022-12-12,Winter Jacket,586,0
+2022-12-19,Winter Jacket,505,0
+2022-12-26,Winter Jacket,544,0
+2023-01-02,Winter Jacket,536,0
+2023-01-09,Winter Jacket,544,0
+2023-01-16,Winter Jacket,486,0
+2023-01-23,Winter Jacket,513,0
+2023-01-30,Winter Jacket,442,0
+2023-02-06,Winter Jacket,376,0
+2023-02-13,Winter Jacket,378,0
+2023-02-20,Winter Jacket,404,0
+2023-02-27,Winter Jacket,405,0
+2023-03-06,Winter Jacket,360,0
+2023-03-13,Winter Jacket,422,1
+2023-03-20,Winter Jacket,322,0
+2023-03-27,Winter Jacket,297,0
+2023-04-03,Winter Jacket,287,0
+2023-04-10,Winter Jacket,233,0
+2023-04-17,Winter Jacket,227,0
+2023-04-24,Winter Jacket,224,0
+2023-05-01,Winter Jacket,190,0
+2023-05-08,Winter Jacket,186,0
+2023-05-15,Winter Jacket,153,0
+2023-05-22,Winter Jacket,158,0
+2023-05-29,Winter Jacket,150,0
+2023-06-05,Winter Jacket,121,0
+2023-06-12,Winter Jacket,138,0
+2023-06-19,Winter Jacket,138,0
+2023-06-26,Winter Jacket,150,0
+2023-07-03,Winter Jacket,151,0
+2023-07-10,Winter Jacket,188,0
+2023-07-17,Winter Jacket,242,1
+2023-07-24,Winter Jacket,195,0
+2023-07-31,Winter Jacket,208,0
+2023-08-07,Winter Jacket,207,0
+2023-08-14,Winter Jacket,249,0
+2023-08-21,Winter Jacket,270,0
+2023-08-28,Winter Jacket,344,0
+2023-09-04,Winter Jacket,329,0
+2023-09-11,Winter Jacket,460,1
+2023-09-18,Winter Jacket,440,1
+2023-09-25,Winter Jacket,415,0
+2023-10-02,Winter Jacket,348,0
+2023-10-09,Winter Jacket,478,0
+2023-10-16,Winter Jacket,434,0
+2023-10-23,Winter Jacket,443,0
+2023-10-30,Winter Jacket,494,0
+2023-11-06,Winter Jacket,544,0
+2023-11-13,Winter Jacket,522,0
+2023-11-20,Winter Jacket,501,0
+2023-11-27,Winter Jacket,567,0
+2023-12-04,Winter Jacket,521,0
+2023-12-11,Winter Jacket,548,0
+2023-12-18,Winter Jacket,527,0
+2023-12-25,Winter Jacket,555,0
+2024-01-01,Winter Jacket,538,0
+2024-01-08,Winter Jacket,538,0
+2024-01-15,Winter Jacket,767,1
+2024-01-22,Winter Jacket,582,1
+2024-01-29,Winter Jacket,535,0
+2024-02-05,Winter Jacket,381,0
+2024-02-12,Winter Jacket,410,0
+2024-02-19,Winter Jacket,430,0
+2024-02-26,Winter Jacket,396,0
+2024-03-04,Winter Jacket,389,0
+2024-03-11,Winter Jacket,342,0
+2024-03-18,Winter Jacket,324,0
+2024-03-25,Winter Jacket,299,0
+2024-04-01,Winter Jacket,277,0
+2024-04-08,Winter Jacket,256,0
+2024-04-15,Winter Jacket,230,0
+2024-04-22,Winter Jacket,207,0
+2024-04-29,Winter Jacket,191,0
+2024-05-06,Winter Jacket,182,0
+2024-05-13,Winter Jacket,169,0
+2024-05-20,Winter Jacket,148,0
+2024-05-27,Winter Jacket,138,0
+2024-06-03,Winter Jacket,158,1
+2024-06-10,Winter Jacket,159,0
+2024-06-17,Winter Jacket,131,0
+2024-06-24,Winter Jacket,140,0
+2024-07-01,Winter Jacket,164,0
+2024-07-08,Winter Jacket,150,0
+2024-07-15,Winter Jacket,158,0
+2024-07-22,Winter Jacket,189,0
+2024-07-29,Winter Jacket,230,0
+2024-08-05,Winter Jacket,235,0
+2024-08-12,Winter Jacket,297,0
+2024-08-19,Winter Jacket,295,0
+2024-08-26,Winter Jacket,279,0
+2024-09-02,Winter Jacket,335,0
+2024-09-09,Winter Jacket,398,1
+2024-09-16,Winter Jacket,400,0
+2024-09-23,Winter Jacket,398,0
+2024-09-30,Winter Jacket,566,1
+2024-10-07,Winter Jacket,513,0
+2024-10-14,Winter Jacket,537,0
+2024-10-21,Winter Jacket,499,0
+2024-10-28,Winter Jacket,554,0
+2024-11-04,Winter Jacket,527,0
+2024-11-11,Winter Jacket,562,0
+2024-11-18,Winter Jacket,506,0
+2024-11-25,Winter Jacket,542,0
+2024-12-02,Winter Jacket,603,0
+2024-12-09,Winter Jacket,510,0
+2024-12-16,Winter Jacket,585,0
+2024-12-23,Winter Jacket,584,0
+2021-01-04,Notebook,921,1
+2021-01-11,Notebook,767,1
+2021-01-18,Notebook,589,0
+2021-01-25,Notebook,696,0
+2021-02-01,Notebook,806,1
+2021-02-08,Notebook,610,0
+2021-02-15,Notebook,548,0
+2021-02-22,Notebook,591,0
+2021-03-01,Notebook,558,0
+2021-03-08,Notebook,642,0
+2021-03-15,Notebook,549,0
+2021-03-22,Notebook,600,0
+2021-03-29,Notebook,652,0
+2021-04-05,Notebook,655,0
+2021-04-12,Notebook,620,0
+2021-04-19,Notebook,685,0
+2021-04-26,Notebook,712,0
+2021-05-03,Notebook,874,1
+2021-05-10,Notebook,737,0
+2021-05-17,Notebook,726,0
+2021-05-24,Notebook,821,0
+2021-05-31,Notebook,781,0
+2021-06-07,Notebook,730,0
+2021-06-14,Notebook,864,0
+2021-06-21,Notebook,996,1
+2021-06-28,Notebook,962,0
+2021-07-05,Notebook,1166,1
+2021-07-12,Notebook,802,0
+2021-07-19,Notebook,1005,0
+2021-07-26,Notebook,985,0
+2021-08-02,Notebook,1030,0
+2021-08-09,Notebook,998,0
+2021-08-16,Notebook,1091,0
+2021-08-23,Notebook,965,0
+2021-08-30,Notebook,1084,0
+2021-09-06,Notebook,1043,0
+2021-09-13,Notebook,899,0
+2021-09-20,Notebook,890,0
+2021-09-27,Notebook,987,0
+2021-10-04,Notebook,943,0
+2021-10-11,Notebook,853,0
+2021-10-18,Notebook,890,0
+2021-10-25,Notebook,944,0
+2021-11-01,Notebook,882,0
+2021-11-08,Notebook,1064,0
+2021-11-15,Notebook,852,0
+2021-11-22,Notebook,941,0
+2021-11-29,Notebook,942,0
+2021-12-06,Notebook,792,0
+2021-12-13,Notebook,764,0
+2021-12-20,Notebook,747,0
+2021-12-27,Notebook,742,0
+2022-01-03,Notebook,709,0
+2022-01-10,Notebook,649,0
+2022-01-17,Notebook,705,0
+2022-01-24,Notebook,653,0
+2022-01-31,Notebook,764,0
+2022-02-07,Notebook,686,0
+2022-02-14,Notebook,772,1
+2022-02-21,Notebook,652,0
+2022-02-28,Notebook,646,0
+2022-03-07,Notebook,668,0
+2022-03-14,Notebook,683,1
+2022-03-21,Notebook,573,0
+2022-03-28,Notebook,598,0
+2022-04-04,Notebook,646,0
+2022-04-11,Notebook,499,0
+2022-04-18,Notebook,634,0
+2022-04-25,Notebook,758,0
+2022-05-02,Notebook,657,0
+2022-05-09,Notebook,748,0
+2022-05-16,Notebook,775,0
+2022-05-23,Notebook,806,0
+2022-05-30,Notebook,849,0
+2022-06-06,Notebook,893,0
+2022-06-13,Notebook,952,0
+2022-06-20,Notebook,862,0
+2022-06-27,Notebook,857,0
+2022-07-04,Notebook,961,0
+2022-07-11,Notebook,982,0
+2022-07-18,Notebook,1290,1
+2022-07-25,Notebook,891,0
+2022-08-01,Notebook,1064,0
+2022-08-08,Notebook,927,0
+2022-08-15,Notebook,1055,0
+2022-08-22,Notebook,1014,0
+2022-08-29,Notebook,1137,0
+2022-09-05,Notebook,945,0
+2022-09-12,Notebook,1328,1
+2022-09-19,Notebook,1345,1
+2022-09-26,Notebook,1012,0
+2022-10-03,Notebook,1042,0
+2022-10-10,Notebook,982,0
+2022-10-17,Notebook,1010,0
+2022-10-24,Notebook,1009,0
+2022-10-31,Notebook,1161,1
+2022-11-07,Notebook,1168,1
+2022-11-14,Notebook,789,0
+2022-11-21,Notebook,790,0
+2022-11-28,Notebook,847,0
+2022-12-05,Notebook,774,0
+2022-12-12,Notebook,812,0
+2022-12-19,Notebook,860,0
+2022-12-26,Notebook,844,0
+2023-01-02,Notebook,738,0
+2023-01-09,Notebook,670,0
+2023-01-16,Notebook,648,0
+2023-01-23,Notebook,771,0
+2023-01-30,Notebook,718,0
+2023-02-06,Notebook,653,0
+2023-02-13,Notebook,656,0
+2023-02-20,Notebook,635,0
+2023-02-27,Notebook,664,0
+2023-03-06,Notebook,639,0
+2023-03-13,Notebook,674,0
+2023-03-20,Notebook,679,0
+2023-03-27,Notebook,611,0
+2023-04-03,Notebook,851,1
+2023-04-10,Notebook,739,0
+2023-04-17,Notebook,720,0
+2023-04-24,Notebook,917,1
+2023-05-01,Notebook,696,0
+2023-05-08,Notebook,719,0
+2023-05-15,Notebook,781,0
+2023-05-22,Notebook,771,0
+2023-05-29,Notebook,891,0
+2023-06-05,Notebook,1061,1
+2023-06-12,Notebook,843,0
+2023-06-19,Notebook,977,0
+2023-06-26,Notebook,865,0
+2023-07-03,Notebook,960,0
+2023-07-10,Notebook,1181,1
+2023-07-17,Notebook,1174,0
+2023-07-24,Notebook,1023,0
+2023-07-31,Notebook,977,0
+2023-08-07,Notebook,1058,0
+2023-08-14,Notebook,1316,1
+2023-08-21,Notebook,1020,0
+2023-08-28,Notebook,1155,0
+2023-09-04,Notebook,1129,0
+2023-09-11,Notebook,1102,0
+2023-09-18,Notebook,1017,0
+2023-09-25,Notebook,1507,1
+2023-10-02,Notebook,1086,0
+2023-10-09,Notebook,1004,0
+2023-10-16,Notebook,1110,0
+2023-10-23,Notebook,1277,1
+2023-10-30,Notebook,1059,0
+2023-11-06,Notebook,999,0
+2023-11-13,Notebook,1093,0
+2023-11-20,Notebook,1071,1
+2023-11-27,Notebook,865,0
+2023-12-04,Notebook,1053,0
+2023-12-11,Notebook,841,0
+2023-12-18,Notebook,756,0
+2023-12-25,Notebook,828,0
+2024-01-01,Notebook,1040,1
+2024-01-08,Notebook,745,0
+2024-01-15,Notebook,635,0
+2024-01-22,Notebook,667,0
+2024-01-29,Notebook,620,0
+2024-02-05,Notebook,778,0
+2024-02-12,Notebook,595,0
+2024-02-19,Notebook,638,0
+2024-02-26,Notebook,685,0
+2024-03-04,Notebook,601,0
+2024-03-11,Notebook,680,0
+2024-03-18,Notebook,634,0
+2024-03-25,Notebook,690,0
+2024-04-01,Notebook,672,0
+2024-04-08,Notebook,692,0
+2024-04-15,Notebook,770,0
+2024-04-22,Notebook,676,0
+2024-04-29,Notebook,774,0
+2024-05-06,Notebook,825,0
+2024-05-13,Notebook,735,0
+2024-05-20,Notebook,741,0
+2024-05-27,Notebook,1052,1
+2024-06-03,Notebook,755,0
+2024-06-10,Notebook,929,0
+2024-06-17,Notebook,982,0
+2024-06-24,Notebook,871,0
+2024-07-01,Notebook,1049,0
+2024-07-08,Notebook,1101,0
+2024-07-15,Notebook,1062,0
+2024-07-22,Notebook,1151,0
+2024-07-29,Notebook,1048,0
+2024-08-05,Notebook,1306,1
+2024-08-12,Notebook,1088,0
+2024-08-19,Notebook,1027,0
+2024-08-26,Notebook,1067,0
+2024-09-02,Notebook,1115,0
+2024-09-09,Notebook,1125,0
+2024-09-16,Notebook,1145,0
+2024-09-23,Notebook,940,0
+2024-09-30,Notebook,1316,0
+2024-10-07,Notebook,1007,0
+2024-10-14,Notebook,1110,0
+2024-10-21,Notebook,1064,0
+2024-10-28,Notebook,976,0
+2024-11-04,Notebook,1039,0
+2024-11-11,Notebook,914,0
+2024-11-18,Notebook,949,0
+2024-11-25,Notebook,1055,0
+2024-12-02,Notebook,870,0
+2024-12-09,Notebook,876,0
+2024-12-16,Notebook,782,0
+2024-12-23,Notebook,858,0

@@ -1,0 +1,5 @@
+model,MAE,RMSE,MAPE_pct
+random_forest,59.86,80.12,9.4
+holt_winters,71.0,95.87,9.72
+seasonal_naive,96.87,133.58,13.08
+naive,209.17,244.6,34.2

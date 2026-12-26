@@ -1,0 +1,4 @@
+product,lead_time_weeks,forecast_total,lead_time_demand,safety_stock,reorder_point
+Notebook,3,8320,2283,267,2550
+Water Bottle,2,6153,1014,190,1204
+Winter Jacket,4,5763,2386,213,2599
